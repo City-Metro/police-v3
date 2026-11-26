@@ -1,7 +1,7 @@
 // Pages Function: GET /api/announcement
 // Proxies the banner from your worker. No wrangler.toml needed: add the service binding in the
 // Cloudflare dashboard (Pages project > Settings > Bindings > Add > Service binding, name: ANNOUNCE).
-const DEFAULT_URL = "https://ride-metro.felixfeger46.workers.dev/api/announcement";
+const DEFAULT_URL = "https://api.alerts.citymetro.xyz/api/announcement";
 
 export async function onRequestGet({ env }) {
   // Optional dashboard variable ANNOUNCEMENT_URL overrides the default below.
