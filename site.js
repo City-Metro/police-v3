@@ -1,7 +1,7 @@
 /* ===== EDIT ME ===== */
 const ANNOUNCEMENT = {
   enabled: true,
-  text: "Welcome to the new City Metro Transit Police website! This website is under development. In an emergency, always call 911.",
+  text: "Welcome to the new City Metro Transit Police website! In an emergency, always call 911.",
   linkText: "Report a concern",
   linkHref: "/"
 };
@@ -25,8 +25,8 @@ const NAV = [
     { label: "City Metro Home", href: "https://citymetro.xyz" },
     { label: "Safety Information", href: "https://citymetro.xyz/safety" },
     { label: "Customer Code of Conduct", href: "https://police.citymetro.xyz/customercodeofconduct.pdf" },
-    { label: "Lego City Police", href: "https://lcpolice.wordpress.com" },
-    { label: "LCSD", href: "https://lcsdonline.wordpress.com" } ] }
+    { label: "Lego City Police", href: "https://lccity.republicstates.xyz/police/home" },
+    { label: "LCSD", href: "https://lccounty.republicstates.xyz/sheriff/home" } ] }
 ];
 const NOUPE_SNIPPET = `<script src='https://www.noupe.com/embed/01a0f9a8fe0870008c410c945c6507b28d60.js'></script>`;
 const SOCIAL = [
